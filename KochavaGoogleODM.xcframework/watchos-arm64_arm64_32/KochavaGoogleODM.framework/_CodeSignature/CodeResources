@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Kpm1xX8L5HulFUVRMC+gce059rk=
+		FSxqdOzQY8dui+Ri3Tj5pe6d24E=
 		</data>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		5wf6G2MskSOr9EYVtWwKSS3cp2k=
+		37trDdxThFZiakbAw2tPYlZ0gdM=
 		</data>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		5wf6G2MskSOr9EYVtWwKSS3cp2k=
+		37trDdxThFZiakbAw2tPYlZ0gdM=
 		</data>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -85,11 +85,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5wf6G2MskSOr9EYVtWwKSS3cp2k=
+			37trDdxThFZiakbAw2tPYlZ0gdM=
 			</data>
 			<key>hash2</key>
 			<data>
-			94SVHIllu/yV0D50ous2nExGLkGsfZ5jLfbDpVyoD9A=
+			hXRQhSBOH5g4XFuoZrIqJuv4uljnZybAXmWlHfrDnaQ=
 			</data>
 		</dict>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
@@ -129,11 +129,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5wf6G2MskSOr9EYVtWwKSS3cp2k=
+			37trDdxThFZiakbAw2tPYlZ0gdM=
 			</data>
 			<key>hash2</key>
 			<data>
-			94SVHIllu/yV0D50ous2nExGLkGsfZ5jLfbDpVyoD9A=
+			hXRQhSBOH5g4XFuoZrIqJuv4uljnZybAXmWlHfrDnaQ=
 			</data>
 		</dict>
 		<key>Modules/KochavaGoogleODM.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
